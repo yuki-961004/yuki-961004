@@ -6,6 +6,7 @@ project:
 
 website:
   title: "Mengzhen Hu (YuKi)"
+  favicon: fig/logo.png
   navbar:
     logo: fig/logo.png
     right: 
