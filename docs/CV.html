@@ -320,6 +320,7 @@ gtag('config', 'G-1SZEQKJ1H1', { 'anonymize_ip': true});
   <li><a href="#project-1" id="toc-project-1" class="nav-link" data-scroll-target="#project-1">Project 1</a></li>
   <li><a href="#project-2" id="toc-project-2" class="nav-link" data-scroll-target="#project-2">Project 2</a></li>
   <li><a href="#project-3" id="toc-project-3" class="nav-link" data-scroll-target="#project-3">Project 3</a></li>
+  <li><a href="#project-4" id="toc-project-4" class="nav-link" data-scroll-target="#project-4">Project 4</a></li>
   <li><a href="#project-5" id="toc-project-5" class="nav-link" data-scroll-target="#project-5">Project 5</a></li>
   <li><a href="#project-6" id="toc-project-6" class="nav-link" data-scroll-target="#project-6">Project 6</a></li>
   <li><a href="#project-7" id="toc-project-7" class="nav-link" data-scroll-target="#project-7">Project 7</a></li>
@@ -327,7 +328,7 @@ gtag('config', 'G-1SZEQKJ1H1', { 'anonymize_ip': true});
   </ul></li>
   <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">Skills</a>
   <ul class="collapse">
-  <li><a href="#programming" id="toc-programming" class="nav-link" data-scroll-target="#programming">Programming:</a></li>
+  <li><a href="#technical-skills" id="toc-technical-skills" class="nav-link" data-scroll-target="#technical-skills">Technical Skills</a></li>
   </ul></li>
   <li><a href="#referees" id="toc-referees" class="nav-link" data-scroll-target="#referees">Referees</a></li>
   </ul>
@@ -452,6 +453,15 @@ body.quarto-dark .floating-dl-btn {
 }
 
 @media print {
+  #project-3 {
+    break-before: page;
+  }
+
+  #quarto-content {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
   /* 防止标题打印在页面底部而内容在下一页（避免孤立标题） */
   h1, h2, h3, h4, h5, h6, .project-title {
     page-break-after: avoid !important;
@@ -488,7 +498,7 @@ body.quarto-dark .floating-dl-btn {
 }
 </style>
 
-<a class="floating-dl-btn" onclick="window.print()" title="Download as PDF">
+<a class="floating-dl-btn" href="CV.pdf" download="" title="Download as PDF">
   <i class="bi bi-file-earmark-arrow-down-fill" style="font-size: 24px;"></i>
 </a>
 
@@ -564,17 +574,17 @@ body.quarto-dark .floating-dl-btn {
 <section id="research-software" class="level2">
 <h2 class="anchored" data-anchor-id="research-software">Research Software</h2>
 <ul>
-<li>YuKi &amp; Xinyu. (2026). multiRL: Reinforcement Learning Tools for Multi-Armed Bandit. R package version 0.3.7. https://CRAN.R-project.org/package=multiRL</li>
-<li>YuKi. (2025). binaryRL: Reinforcement Learning Tools for Two-Alternative Forced Choice Tasks. R package version 0.9.9. https://CRAN.R-project.org/package=binaryRL</li>
-<li>YuKi. (2026). metaSDT: A Cross-Language Signal Detection Theory Modeling Framework. Package in development. https://github.com/yuki-961004/metaSDT</li>
-<li>YuKi. (2026). abcpp: A Lightweight, Embeddable C++ Backend for Offline Approximate Bayesian Computation. Package in development. https://github.com/yuki-961004/abcpp</li>
+<li>YuKi &amp; Xinyu. (2026). multiRL: Reinforcement Learning Tools for Multi-Armed Bandit. R package version 0.3.7. <a href="https://CRAN.R-project.org/package=multiRL" class="uri">https://CRAN.R-project.org/package=multiRL</a></li>
+<li>YuKi. (2025). binaryRL: Reinforcement Learning Tools for Two-Alternative Forced Choice Tasks. R package version 0.9.9. <a href="https://CRAN.R-project.org/package=binaryRL" class="uri">https://CRAN.R-project.org/package=binaryRL</a></li>
+<li>YuKi. (2026). metaSDT: A Cross-Language Signal Detection Theory Modeling Framework. Package in development. <a href="https://github.com/yuki-961004/metaSDT" class="uri">https://github.com/yuki-961004/metaSDT</a></li>
+<li>YuKi. (2026). abcpp: A Lightweight, Embeddable C++ Backend for Offline Approximate Bayesian Computation. Package in development. <a href="https://github.com/yuki-961004/abcpp" class="uri">https://github.com/yuki-961004/abcpp</a></li>
 </ul>
 </section>
 <section id="utility-software" class="level2">
 <h2 class="anchored" data-anchor-id="utility-software">Utility Software</h2>
 <ul>
-<li>YuKi. (2026). StartFlow: A Windows utility to manage and sequence the execution order of startup programs. https://github.com/yuki-961004/StartFlow</li>
-<li>YuKi. (2026). MultiTap: A Windows audio tool for simultaneous multi-device sound output. https://github.com/yuki-961004/MultiTap</li>
+<li>YuKi. (2026). StartFlow: A Windows utility to manage and sequence the execution order of startup programs. <a href="https://github.com/yuki-961004/StartFlow" class="uri">https://github.com/yuki-961004/StartFlow</a></li>
+<li>YuKi. (2026). MultiTap: A Windows audio tool for simultaneous multi-device sound output. <a href="https://github.com/yuki-961004/MultiTap" class="uri">https://github.com/yuki-961004/MultiTap</a></li>
 </ul>
 </section>
 <section id="rstudio-theme" class="level2">
@@ -586,14 +596,14 @@ body.quarto-dark .floating-dl-btn {
 <section id="publications" class="level2">
 <h2 class="anchored" data-anchor-id="publications">Publications</h2>
 <ul>
-<li><strong>Hu, M.</strong><sup>#</sup>, Liu, Z.<sup>#</sup>, Zheng, Y., Sui, J., &amp; Chuan-Peng, H. (2025). A multiverse assessment of the reliability of the self-matching task as a measurement of the self-prioritization effect. <em>Behavior Research Methods, 57</em>(1), 37. https://doi.org/10.3758/s13428-024-02538-6</li>
-<li>Liu, Z., Wang, X., Wang, Z., Yan, W., &amp; <strong>Hu, M.</strong> (2025). Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice. <em>American Psychologist</em>. https://doi.org/10.1037/amp0001503</li>
+<li><strong>Hu, M.</strong><sup>#</sup>, Liu, Z.<sup>#</sup>, Zheng, Y., Sui, J., &amp; Chuan-Peng, H. (2025). A multiverse assessment of the reliability of the self-matching task as a measurement of the self-prioritization effect. <em>Behavior Research Methods, 57</em>(1), 37. <a href="https://doi.org/10.3758/s13428-024-02538-6" class="uri">https://doi.org/10.3758/s13428-024-02538-6</a></li>
+<li>Liu, Z., Wang, X., Wang, Z., Yan, W., &amp; <strong>Hu, M.</strong> (2025). Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice. <em>American Psychologist</em>. <a href="https://doi.org/10.1037/amp0001503" class="uri">https://doi.org/10.1037/amp0001503</a></li>
 </ul>
 </section>
 <section id="manuscript" class="level2">
 <h2 class="anchored" data-anchor-id="manuscript">Manuscript</h2>
 <ul>
-<li><strong>Hu, M.</strong>, Liu, Z., Wang, X., &amp; Li, R. (2025). binaryRL: Reinforcement Learning Modeling of Two-Alternative Forced Choice Decision Making in R—A Step-by-Step Tutorial. <em>OSF</em> https://doi.org/10.31234/osf.io/b7tvc_v2.</li>
+<li><strong>Hu, M.</strong>, Liu, Z., Wang, X., &amp; Li, R. (2025). binaryRL: Reinforcement Learning Modeling of Two-Alternative Forced Choice Decision Making in R—A Step-by-Step Tutorial. <em>OSF</em> <a href="https://doi.org/10.31234/osf.io/b7tvc_v2" class="uri">https://doi.org/10.31234/osf.io/b7tvc_v2</a>.</li>
 </ul>
 </section>
 <section id="research-projects" class="level2">
@@ -603,7 +613,7 @@ body.quarto-dark .floating-dl-btn {
 <div class="project-title">
 Discovering the Rules of Learning: A Self-Pruning Framework for Interpretable Reinforcement Learning
 </div>
-<p><em>This project explores a third path between handcrafted reinforcement-learning models and black-box neural networks. Instead of fixing in advance how trial-level parameters such as learning rate or decision temperature should change, the model starts from a broad set of psychologically meaningful predictors and lets the data decide which relationships are actually needed. Through joint estimation and automatic pruning, minusRL reduces this rich candidate space into explicit, compact regression equations that describe why each parameter changes over time. The goal is to keep the flexibility of data-driven modeling while ending with a model that psychologists can still read, interpret, and test.</em></p>
+<p><em>This project explores a third path between handcrafted reinforcement-learning models and black-box neural networks. Instead of fixing in advance how trial-level parameters such as learning rate or decision temperature should change, the model starts from a broad set of psychologically meaningful predictors and lets the data decide which relationships are actually needed. Through joint estimation and automatic pruning, minusRL reduces this rich candidate space into explicit, compact regression equations that describe why each parameter changes over time. Candidate predictors include prediction errors, option switches, and differences in learned values across options. The workflow first selects predictors for each parameter and then evaluates which model parameters can be pruned. Nested cross-validation is used to evaluate predictive performance on held-out data. The goal is to keep the flexibility of data-driven modeling while ending with a model that psychologists can still read, interpret, and test.</em></p>
 </section>
 <section id="project-2" class="level3">
 <h3 class="anchored" data-anchor-id="project-2">Project 2</h3>
@@ -623,12 +633,15 @@ binaryRL: Reinforcement Learning Modeling of Two-Alternative Forced Choice Decis
 <div class="cv-links">
 <p><a href="https://github.com/yuki-961004/binaryRL" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://doi.org/10.31234/osf.io/b7tvc_v1" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://doi.org/10.31234/osf.io/b7tvc_v1" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
 </div>
-<p><em>Building reinforcement learning (RL) models can be a steep learning curve for many psychologists. To bridge this gap, we developed an R package that enables researchers to construct complex RL models using intuitive if-else logic. By providing a streamlined workflow, the package simplifies the entire process—from model specification to parameter estimation—making computational modeling accessible to all.</em> ### Project 4</p>
+<p><em>Building reinforcement learning (RL) models can be a steep learning curve for many psychologists. To bridge this gap, we developed an R package that enables researchers to construct complex RL models using intuitive if-else logic. By providing a streamlined workflow, the package simplifies the entire process—from model specification to parameter estimation—making computational modeling accessible to all.</em></p>
+</section>
+<section id="project-4" class="level3">
+<h3 class="anchored" data-anchor-id="project-4">Project 4</h3>
 <div class="project-title">
 Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice
 </div>
 <div class="cv-links">
-<p><a href="https://github.com/HelenLiu0609/Effectiveness_RegisteredReport" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://osf.io/2kezn/" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://dx.doi.org/10.1037/amp0001503" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
+<p><a href="https://osf.io/2kezn/" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://dx.doi.org/10.1037/amp0001503" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
 </div>
 <p><em>This project conducted a meta-analytical comparison of 120 pairs of Registered Reports (RRs) and non-Registered Reports (non-RRs) from 34 psychological journals, matched by journal, publication time, and research topic. It examined the academic recognition (citations) and public dissemination (Altmetric Attention Scores and Twitter posts) of RRs compared to traditional articles, controlling for factors like null-results reporting, transparency, and authorship.</em></p>
 <ul>
@@ -670,7 +683,7 @@ A multiverse assessment of the reliability of the self-matching task as a measur
 A Meta-analytical Comparison of the Self Prioritization Effect.
 </div>
 <div class="cv-links">
-<p><a href="https://github.com/yuki-961004/Meta_SPMT" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://doi.org/10.17605/osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
+<p><a href="https://osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://doi.org/10.17605/osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
 </div>
 <p><em>This meta-analysis aims to quantify the overall Self-Prioritization Effect (SPE) observed in associative learning tasks, such as the Self-Matching Task and the Ownership paradigm. It will investigate the magnitude, generalizability, and specificity of the SPE, exploring how its effect size varies across different cognitive processes and identifying potential moderators including associative learning task types, baseline conditions, individual differences, experimental procedures, and publication-related factors.</em></p>
 <ul>
@@ -690,7 +703,7 @@ A Meta-analytical Comparison of the Self Prioritization Effect.
 The Heterogeneity of Youth Depression Scales
 </div>
 <div class="cv-links">
-<p><a href="https://github.com/Chuan-Peng-Lab/YouthDepressioninScales" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://doi.org/10.31234/osf.io/scb6v" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://doi.org/10.31234/osf.io/scb6v" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
+<p><a href="https://github.com/Chuan-Peng-Lab/YouthDepressioninScales" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://doi.org/10.31234/osf.io/scb6v_v2" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a> <a href="https://doi.org/10.31234/osf.io/scb6v_v2" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
 </div>
 <p><strong>Role: Contributor</strong></p>
 <p><em>This study systematically examined the heterogeneity of depression scales for Chinese children and adolescents. Across 27 scales, we found substantial differences in symptom coverage and low overlap between instruments. These findings suggest that youth depression scales are not interchangeable and highlight the need for culturally and developmentally adapted assessment tools in non-Western contexts.</em></p>
@@ -704,7 +717,7 @@ The Heterogeneity of Youth Depression Scales
 Business Decision-making Game Facilitates Training Effectiveness: A Three-level Meta‑Analysis
 </div>
 <div class="cv-links">
-<p><a href="https://github.com/HelenLiu0609/Meta_SimulationGame_Business" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a> <a href="https://doi.org/10.5465/AMPROC.2024.13471abstract" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
+<p><a href="https://doi.org/10.5465/AMPROC.2024.13471abstract" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a></p>
 </div>
 <p><strong>Role: Contributor</strong></p>
 <p><em>This three-level meta-analysis of 41 studies (N = 8376) reveals that business decision-making games significantly enhance training effectiveness with a moderate overall effect (g = 0.53). These positive outcomes remain robust across various participant types, game designs, and academic fields, supporting the broad implementation of such games in business education.</em></p>
@@ -715,12 +728,16 @@ Business Decision-making Game Facilitates Training Effectiveness: A Three-level 
 </section>
 <section id="skills" class="level2">
 <h2 class="anchored" data-anchor-id="skills">Skills</h2>
-<section id="programming" class="level3">
-<h3 class="anchored" data-anchor-id="programming">Programming:</h3>
+<section id="technical-skills" class="level3">
+<h3 class="anchored" data-anchor-id="technical-skills">Technical Skills</h3>
 <ul>
-<li><p>Proficient in C++, R, Python, Mplus, SPSS, HLM and LaTeX.</p></li>
-<li><p>Proficient in Keras/Keras3 for building Recurrent Neural Networks.</p></li>
-<li><p>Basic programming knowledge in PsychoPy and E-prime.</p></li>
+<li><strong>Programming:</strong> R, Python, C++, Rcpp, JavaScript, HTML, CSS, and LaTeX.</li>
+<li><strong>Computational modeling:</strong> Reinforcement Learning, Drift Diffusion Model, Signal Detection Theory, parameter estimation, model comparison, nested cross-validation, simulation, and parameter recovery.</li>
+<li><strong>Neural networks:</strong> PyTorch and Keras for building recurrent neural networks and integrating neural networks with reinforcement learning models.</li>
+<li><strong>Scientific software development:</strong> Development of R and Python packages with C++ computational backends; design of modular modeling workflows and interactive tools.</li>
+<li><strong>Web development and visualization:</strong> Building browser-based interfaces for model configuration, job management, simulations, and interactive visualization.</li>
+<li><strong>Statistical software:</strong> Mplus, SPSS, and HLM.</li>
+<li><strong>Experiment programming:</strong> PsychoPy and E-Prime.</li>
 </ul>
 </section>
 </section>

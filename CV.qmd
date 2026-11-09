@@ -100,6 +100,15 @@ body.quarto-dark .floating-dl-btn {
 }
 
 @media print {
+  #project-3 {
+    break-before: page;
+  }
+
+  #quarto-content {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
   /* 防止标题打印在页面底部而内容在下一页（避免孤立标题） */
   h1, h2, h3, h4, h5, h6, .project-title {
     page-break-after: avoid !important;
@@ -136,7 +145,7 @@ body.quarto-dark .floating-dl-btn {
 }
 </style>
 
-<a class="floating-dl-btn" onclick="window.print()" title="Download as PDF">
+<a class="floating-dl-btn" href="CV.pdf" download title="Download as PDF">
   <i class="bi bi-file-earmark-arrow-down-fill" style="font-size: 24px;"></i>
 </a>
 
@@ -224,31 +233,31 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 - 2015.09 ~ 2019.06	B.Sc. in Psychology, Capital Normal University, Beijing, China
 
 ## Research Software
-- YuKi & Xinyu. (2026). multiRL: Reinforcement Learning Tools for Multi-Armed Bandit. R package version 0.3.7. https://CRAN.R-project.org/package=multiRL 
-- YuKi. (2025). binaryRL: Reinforcement Learning Tools for Two-Alternative Forced Choice Tasks. R package version 0.9.9. https://CRAN.R-project.org/package=binaryRL 
-- YuKi. (2026). metaSDT: A Cross-Language Signal Detection Theory Modeling Framework. Package in development. https://github.com/yuki-961004/metaSDT
-- YuKi. (2026). abcpp: A Lightweight, Embeddable C++ Backend for Offline Approximate Bayesian Computation. Package in development. https://github.com/yuki-961004/abcpp
+- YuKi & Xinyu. (2026). multiRL: Reinforcement Learning Tools for Multi-Armed Bandit. R package version 0.3.7. <https://CRAN.R-project.org/package=multiRL> 
+- YuKi. (2025). binaryRL: Reinforcement Learning Tools for Two-Alternative Forced Choice Tasks. R package version 0.9.9. <https://CRAN.R-project.org/package=binaryRL> 
+- YuKi. (2026). metaSDT: A Cross-Language Signal Detection Theory Modeling Framework. Package in development. <https://github.com/yuki-961004/metaSDT>
+- YuKi. (2026). abcpp: A Lightweight, Embeddable C++ Backend for Offline Approximate Bayesian Computation. Package in development. <https://github.com/yuki-961004/abcpp>
 
 ## Utility Software
-- YuKi. (2026). StartFlow: A Windows utility to manage and sequence the execution order of startup programs. https://github.com/yuki-961004/StartFlow
-- YuKi. (2026). MultiTap: A Windows audio tool for simultaneous multi-device sound output. https://github.com/yuki-961004/MultiTap
+- YuKi. (2026). StartFlow: A Windows utility to manage and sequence the execution order of startup programs. <https://github.com/yuki-961004/StartFlow>
+- YuKi. (2026). MultiTap: A Windows audio tool for simultaneous multi-device sound output. <https://github.com/yuki-961004/MultiTap>
 
 ## RStudio Theme
 - A VS Code–inspired dark theme for the RStudio IDE ([RSCode](https://github.com/yuki-961004/RSCode)).
 
 ## Publications 
--	**Hu, M.**<sup>#</sup>, Liu, Z.<sup>#</sup>, Zheng, Y., Sui, J., & Chuan-Peng, H. (2025). A multiverse assessment of the reliability of the self-matching task as a measurement of the self-prioritization effect. *Behavior Research Methods, 57*(1), 37. https://doi.org/10.3758/s13428-024-02538-6 
--	Liu, Z., Wang, X., Wang, Z., Yan, W., & **Hu, M.** (2025). Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice. *American Psychologist*. https://doi.org/10.1037/amp0001503
+-	**Hu, M.**<sup>#</sup>, Liu, Z.<sup>#</sup>, Zheng, Y., Sui, J., & Chuan-Peng, H. (2025). A multiverse assessment of the reliability of the self-matching task as a measurement of the self-prioritization effect. *Behavior Research Methods, 57*(1), 37. <https://doi.org/10.3758/s13428-024-02538-6> 
+-	Liu, Z., Wang, X., Wang, Z., Yan, W., & **Hu, M.** (2025). Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice. *American Psychologist*. <https://doi.org/10.1037/amp0001503>
 
 ## Manuscript 
--	**Hu, M.**, Liu, Z., Wang, X., & Li, R. (2025). binaryRL: Reinforcement Learning Modeling of Two-Alternative Forced Choice Decision Making in R—A Step-by-Step Tutorial. *OSF* https://doi.org/10.31234/osf.io/b7tvc_v2. 
+-	**Hu, M.**, Liu, Z., Wang, X., & Li, R. (2025). binaryRL: Reinforcement Learning Modeling of Two-Alternative Forced Choice Decision Making in R—A Step-by-Step Tutorial. *OSF* <https://doi.org/10.31234/osf.io/b7tvc_v2>. 
 
 ## Research Projects 
 ### Project 1
 
 <div class="project-title">Discovering the Rules of Learning: A Self-Pruning Framework for Interpretable Reinforcement Learning</div>
 
-*This project explores a third path between handcrafted reinforcement-learning models and black-box neural networks. Instead of fixing in advance how trial-level parameters such as learning rate or decision temperature should change, the model starts from a broad set of psychologically meaningful predictors and lets the data decide which relationships are actually needed. Through joint estimation and automatic pruning, minusRL reduces this rich candidate space into explicit, compact regression equations that describe why each parameter changes over time. The goal is to keep the flexibility of data-driven modeling while ending with a model that psychologists can still read, interpret, and test.*
+*This project explores a third path between handcrafted reinforcement-learning models and black-box neural networks. Instead of fixing in advance how trial-level parameters such as learning rate or decision temperature should change, the model starts from a broad set of psychologically meaningful predictors and lets the data decide which relationships are actually needed. Through joint estimation and automatic pruning, minusRL reduces this rich candidate space into explicit, compact regression equations that describe why each parameter changes over time. Candidate predictors include prediction errors, option switches, and differences in learned values across options. The workflow first selects predictors for each parameter and then evaluates which model parameters can be pruned. Nested cross-validation is used to evaluate predictive performance on held-out data. The goal is to keep the flexibility of data-driven modeling while ending with a model that psychologists can still read, interpret, and test.*
 
 ### Project 2
 
@@ -271,12 +280,12 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 </div>
 
 *Building reinforcement learning (RL) models can be a steep learning curve for many psychologists. To bridge this gap, we developed an R package that enables researchers to construct complex RL models using intuitive if-else logic. By providing a streamlined workflow, the package simplifies the entire process—from model specification to parameter estimation—making computational modeling accessible to all.*
+
 ### Project 4
 
 <div class="project-title">Registered reports in psychology across scholarly citations and public dissemination: A comparative meta evaluation of more than a decade of practice</div>
 
 <div class="cv-links">
-  <a href="https://github.com/HelenLiu0609/Effectiveness_RegisteredReport" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a>
   <a href="https://osf.io/2kezn/" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a>
   <a href="https://dx.doi.org/10.1037/amp0001503" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a>
 </div>
@@ -316,7 +325,6 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 <div class="project-title">A Meta-analytical Comparison of the Self Prioritization Effect.</div>
 
 <div class="cv-links">
-  <a href="https://github.com/yuki-961004/Meta_SPMT" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a>
   <a href="https://osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a>
   <a href="https://doi.org/10.17605/osf.io/euqmf" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a>
 </div>
@@ -336,8 +344,8 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 
 <div class="cv-links">
   <a href="https://github.com/Chuan-Peng-Lab/YouthDepressioninScales" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a>
-  <a href="https://doi.org/10.31234/osf.io/scb6v" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a>
-  <a href="https://doi.org/10.31234/osf.io/scb6v" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a>
+  <a href="https://doi.org/10.31234/osf.io/scb6v_v2" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-osf"></i> OSF</a>
+  <a href="https://doi.org/10.31234/osf.io/scb6v_v2" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a>
 </div>
 
 **Role: Contributor**
@@ -351,7 +359,6 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 <div class="project-title">Business Decision-making Game Facilitates Training Effectiveness: A Three-level Meta‑Analysis</div>
 
 <div class="cv-links">
-  <a href="https://github.com/HelenLiu0609/Meta_SimulationGame_Business" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="bi bi-github"></i> GitHub</a>
   <a href="https://doi.org/10.5465/AMPROC.2024.13471abstract" target="_blank" style="text-decoration: none; color: var(--bs-secondary-color); transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><i class="ai ai-doi"></i> DOI</a>
 </div>
 
@@ -365,13 +372,15 @@ Cognition, Decision Making, Reinforcement Learning, Open Science.
 
 ## Skills
 
-### Programming: 
+### Technical Skills
 
-- Proficient in C++, R, Python, Mplus, SPSS, HLM and LaTeX. 
-
-- Proficient in Keras/Keras3 for building Recurrent Neural Networks.
-
-- Basic programming knowledge in PsychoPy and E-prime.
+- **Programming:** R, Python, C++, Rcpp, JavaScript, HTML, CSS, and LaTeX.
+- **Computational modeling:** Reinforcement Learning, Drift Diffusion Model, Signal Detection Theory, parameter estimation, model comparison, nested cross-validation, simulation, and parameter recovery.
+- **Neural networks:** PyTorch and Keras for building recurrent neural networks and integrating neural networks with reinforcement learning models.
+- **Scientific software development:** Development of R and Python packages with C++ computational backends; design of modular modeling workflows and interactive tools.
+- **Web development and visualization:** Building browser-based interfaces for model configuration, job management, simulations, and interactive visualization.
+- **Statistical software:** Mplus, SPSS, and HLM.
+- **Experiment programming:** PsychoPy and E-Prime.
 
 ## Referees 
 
